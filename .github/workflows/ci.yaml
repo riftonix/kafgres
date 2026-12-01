@@ -10,8 +10,8 @@ permissions:
 env:
   # renovate: datasource=repology depName=manjaro_stable/dagger
   DAGGER_VERSION: 0.21.11
-  # Pin the unified release interface until go-ci v0.5.0 is tagged.
-  GO_CI_SCENARIO: github.com/riftonix/daggerverse/scenarios/go-ci@f38e8fc0725dd88a1f8bb3b6a6bceaa5f1139096
+  # renovate: datasource=github-tags depName=riftonix/daggerverse versioning=semver extractVersion=^scenarios/go-ci/v(?<version>.*)$
+  GO_CI_SCENARIO: github.com/riftonix/daggerverse/scenarios/go-ci@scenarios/go-ci/v0.5.0
 
 jobs:
   verify:
